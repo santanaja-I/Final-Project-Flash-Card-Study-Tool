@@ -1,1 +1,7 @@
 # Final-Project-Flash-Card-Study-Tool
+This program is an interactive study tool, it quizzes the user, validates their input, tracks their score, and gives them the option to retry any cards they missed.
+---
+
+## Videos
+- [Code Demo]
+- [Code Walkthrough]
