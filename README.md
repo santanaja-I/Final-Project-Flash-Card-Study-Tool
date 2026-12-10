@@ -5,3 +5,5 @@ This program is an interactive study tool, it quizzes the user, validates their 
 ## Videos
 - [Code Demo](https://youtu.be/IxQ8OiA_o9w)
 - [Code Walkthrough](https://youtu.be/Gapnqm5pzXo)
+
+- Status: Ready for review
